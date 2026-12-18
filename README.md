@@ -32,7 +32,7 @@
 </div>
 
 <h2 align="center">GitHub Stats:</h2>
-<small><blockquote>lost 3k commits when i changed emails <img src="https://github.com/DanPlus6/emoji-collection/blob/main/blobcat/meow_sad.png"></blockquote></small>
+<small><blockquote>lost 3k commits when i changed emails <img src="https://github.com/DanPlus6/emoji-collection/blob/main/blobcat/meow_sad.png width=18"></blockquote></small>
 <div align="center">
   <img alt="DanPlus6's Github Stats" src="./assets/gh-stat.svg" width=500 /> 
   <img alt="DanPlus6's Top Languages" src="./assets/gh-stat-top-langs.svg" width=329 />
