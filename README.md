@@ -15,8 +15,8 @@
         <li><a href="https://github.com/DanPlus6/emoji-collection">blobcat collection</a> (not really a project but whtv lol <img alt=":blobcatcozy:" src="https://github.com/DanPlus6/emoji-collection/blob/main/blobcat/blobcatcozy.png" width=20 />)</li>
         <li>possibly an omnisearch-like extension for chromium browsers</li>
         <li>portfolio website/blog website (place to display my poetry 🤷‍♂️)</li>
-        <li>do sm research and go thru pain of designing a cryptography convention just to find out it wont work 🥶</li>
-        <li>paranoid/supa dupa strict firewall whitelist for my apps <img alt=":meow_police:" src="https://github.com/DanPlus6/emoji-collection/blob/main/blobcat/meow_police.png" width=20 /> (spotify bro i swear you do NOT need allat)</li>
+        <li>do sm research and go thru pain of designing a cryptography convention just to find out it was already invented</li>
+        <li>paranoid/supa dupa strict firewall whitelist for my apps <img alt=":meow_police:" src="https://github.com/DanPlus6/emoji-collection/blob/main/blobcat/meow_police.png" width=20 /> (spotify bro i swear you do NOT need allat) (might end up making a repo of my collection of firewall settings and/or mega knowledge database)</li>
       </ul>
     </p>
   </div>
